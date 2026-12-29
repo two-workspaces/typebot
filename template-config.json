@@ -118,7 +118,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "baptistearno/typebot-viewer:3.19.1"
+        "image": "baptistearno/typebot-viewer:3.21.2"
       },
       "networking": {
         "serviceDomains": {
